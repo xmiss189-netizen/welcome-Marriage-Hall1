@@ -1,0 +1,62 @@
+console.log("Welcome Marriage Hall Loaded Successfully");
+// Scroll To Top
+
+document.getElementById("topBtn").onclick=function(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+};
+
+// Dark Mode
+
+document.getElementById("darkBtn").onclick=function(){
+
+document.body.classList.toggle("dark");
+
+};
+
+// Gallery Zoom
+
+function openImage(src){
+
+document.getElementById("lightbox").style.display="flex";
+
+document.getElementById("lightbox-img").src=src;
+
+}
+
+function closeImage(){
+
+document.getElementById("lightbox").style.display="none";
+
+}
+function bookNow(){
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let event = document.getElementById("event").value;
+let guests = document.getElementById("guests").value;
+let date = document.getElementById("date").value;
+let food = document.getElementById("food").value;
+let pack = document.getElementById("package").value;
+
+let message =
+`*Welcome Marriage Hall Booking*
+
+👤 Name: ${name}
+📞 Phone: ${phone}
+🎉 Event: ${event}
+📅 Date: ${date}
+🍽 Food: ${food}
+💎 Package: ${pack}
+👥 Guests: ${guests}`;
+
+window.open(
+"https://wa.me/919919342734?text=" + encodeURIComponent(message),
+"_blank"
+);
+
+}

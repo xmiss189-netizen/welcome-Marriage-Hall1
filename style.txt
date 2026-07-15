@@ -1,0 +1,603 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+header{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(0,0,0,.45);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:gold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:rgba(0,0,0,.45);
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+color:gold;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+max-width:700px;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 40px;
+background:gold;
+color:black;
+text-decoration:none;
+border-radius:35px;
+font-weight:bold;
+}
+
+.btn:hover{
+background:white;
+}
+html,body{
+    width:100%;
+    overflow-x:hidden;
+}
+
+header{
+    width:100%;
+}
+
+.hero{
+    width:100%;
+}
+
+@media (max-width:768px){
+
+nav{
+    flex-direction:column;
+    padding:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.logo{
+    font-size:22px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+/* ABOUT */
+
+.about{
+padding:80px 20px;
+background:#111;
+text-align:center;
+}
+
+.about h2{
+font-size:42px;
+color:gold;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+color:#ddd;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 0 15px rgba(255,215,0,.15);
+}
+
+.card h3{
+color:gold;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card p{
+font-size:17px;
+color:#ddd;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px gold;
+}
+/* PACKAGES */
+
+.packages{
+padding:80px 20px;
+background:#000;
+text-align:center;
+}
+
+.packages h2{
+font-size:42px;
+color:gold;
+margin-bottom:40px;
+}
+
+.package-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.package{
+background:#111;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 15px rgba(255,215,0,.2);
+transition:.4s;
+}
+
+.package:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px gold;
+}
+
+.package h3{
+font-size:30px;
+color:gold;
+margin-bottom:15px;
+}
+
+.package h4{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.package p{
+margin:12px 0;
+font-size:17px;
+color:#ddd;
+}
+
+.package button{
+margin-top:20px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:30px;
+background:gold;
+color:#000;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.package button:hover{
+background:#fff;
+}
+.gallery{
+    padding:80px 20px;
+    background:#000;
+    text-align:center;
+}
+
+.gallery h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.gallery-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+    cursor:pointer;
+}
+
+.gallery-box img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px gold;
+}
+.booking{
+    padding:80px 20px;
+    background:#111;
+    text-align:center;
+}
+
+.booking h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+#bookingForm{
+    max-width:500px;
+    margin:auto;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm button{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+}
+
+#bookingForm button{
+    background:gold;
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#bookingForm button:hover{
+    background:#fff;
+    transform:scale(1.03);
+}
+/* Statistics */
+
+.stats{
+    padding:80px 20px;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    text-align:center;
+}
+
+.stat{
+    width:250px;
+    background:#111;
+    border:2px solid gold;
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+}
+
+.stat:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px gold;
+}
+
+.stat h2{
+    color:gold;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.stat p{
+    color:#ddd;
+    font-size:18px;
+}
+/* Reviews */
+
+.reviews{
+    padding:80px 20px;
+    background:#111;
+    text-align:center;
+}
+
+.reviews h2{
+    color:gold;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.review-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.review-card{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:20px;
+    transition:.4s;
+    border:2px solid rgba(255,215,0,.2);
+}
+
+.review-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px gold;
+}
+
+.review-card img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    margin:0 auto 20px;
+    border:3px solid gold;
+}
+
+.review-card h3{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.review-card p{
+    color:#ddd;
+    line-height:1.7;
+}
+/* FAQ */
+
+.faq{
+    padding:80px 20px;
+    background:#111;
+    text-align:center;
+}
+
+.faq h2{
+    color:gold;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.faq-box{
+    max-width:800px;
+    margin:auto;
+}
+
+.faq-box h3{
+    color:gold;
+    margin-top:25px;
+}
+
+.faq-box p{
+    color:#ddd;
+    margin-top:10px;
+    line-height:1.7;
+}
+
+/* Contact */
+
+.contact{
+    padding:80px 20px;
+    background:#000;
+    text-align:center;
+}
+
+.contact h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.whatsapp-btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#25D366;
+    color:white;
+    padding:15px 35px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.whatsapp-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Map */
+
+.map{
+    padding:80px 20px;
+    background:#111;
+    text-align:center;
+}
+
+.map h2{
+    color:gold;
+    margin-bottom:25px;
+    font-size:40px;
+}
+
+.map iframe{
+    border-radius:15px;
+}
+
+/* Footer */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+    border-top:2px solid gold;
+}
+
+footer h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#ccc;
+    margin:8px 0;
+}
+/* Scroll & Dark Buttons */
+
+#topBtn,
+#darkBtn{
+    position:fixed;
+    right:20px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:gold;
+    color:#000;
+    font-size:22px;
+    cursor:pointer;
+    z-index:9999;
+    box-shadow:0 0 15px rgba(255,215,0,.5);
+}
+
+#topBtn{
+    bottom:90px;
+}
+
+#darkBtn{
+    bottom:20px;
+}
+
+#topBtn:hover,
+#darkBtn:hover{
+    transform:scale(1.1);
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#fff;
+    color:#000;
+}
+
+.dark section,
+.dark footer{
+    background:#f5f5f5;
+    color:#000;
+}
+
+.dark .package,
+.dark .card,
+.dark .review-card,
+.dark .stat{
+    background:#fff;
+    color:#000;
+}
+
+.dark nav{
+    background:#fff;
+}
+
+.dark nav a{
+    color:#000;
+}
+
+/* Lightbox */
+
+#lightbox{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+#lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border:4px solid gold;
+    border-radius:20px;
+}
+
+/* Animation */
+
+section{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+.dark .hero{
+    background:rgba(255,255,255,.5);
+}
+
+.dark .hero h1,
+.dark .hero p,
+.dark h2,
+.dark h3,
+.dark p{
+    color:#000;
+}

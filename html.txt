@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome Marriage Hall</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+WELCOME MARRIAGE HALL
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">About</a></li>
+
+<li><a href="#">Packages</a></li>
+
+<li><a href="#">Gallery</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Celebrate Your Dream Wedding</h1>
+
+<p>
+Luxury Marriage Hall with Royal Interior,
+Premium Decoration,
+Delicious Catering
+and Beautiful Memories.
+</p>
+
+<a href="#" class="btn">
+Book Now
+</a>
+
+</div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Welcome Marriage Hall</h2>
+
+<p>
+Welcome Marriage Hall is a premium venue for Weddings,
+Receptions, Engagements, Birthday Parties and Corporate Events.
+We provide Royal Decoration, Premium Catering and Luxury Services
+to make your special day unforgettable.
+</p>
+
+<div class="features">
+
+<div class="card">
+<h3>💒 Luxury Hall</h3>
+<p>Fully Air Conditioned Royal Marriage Hall.</p>
+</div>
+
+<div class="card">
+<h3>🍽 Premium Catering</h3>
+<p>Veg & Non-Veg Delicious Food Available.</p>
+</div>
+
+<div class="card">
+<h3>📸 Photography</h3>
+<p>Professional Photography & Videography.</p>
+</div>
+
+<div class="card">
+<h3>🚗 Parking</h3>
+<p>Large Parking Space for 300+ Vehicles.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PACKAGES -->
+
+<section id="packages" class="packages">
+
+<h2>Our Wedding Packages</h2>
+
+<div class="package-box">
+
+<div class="package">
+
+<h3>🥇 Gold</h3>
+
+<h4>₹1,50,000</h4>
+
+<p>✔ Luxury Decoration</p>
+<p>✔ Catering (300 Guests)</p>
+<p>✔ DJ Sound System</p>
+
+<button onclick="bookPackage('Gold')">Book Gold</button>
+
+</div>
+
+<div class="package">
+
+<h3>💎 Platinum</h3>
+
+<h4>₹2,50,000</h4>
+
+<p>✔ Royal Decoration</p>
+<p>✔ Premium Catering (500 Guests)</p>
+<p>✔ Photography + DJ</p>
+
+<button onclick="bookPackage('Platinum')">Book Platinum</button>
+</div>
+
+<div class="package">
+
+<h3>👑 Diamond</h3>
+
+<h4>₹3,99,000</h4>
+
+<p>✔ Royal Stage</p>
+<p>✔ Unlimited Catering</p>
+<p>✔ Photography + DJ + LED</p>
+
+<button onclick="bookPackage('Diamond')">Book Diamond</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery">
+
+<h2>Our Gallery</h2>
+
+<div class="gallery-box">
+
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Hall">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Stage">
+
+<img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=800&q=80" alt="Decoration">
+
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80" alt="Wedding">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Bride">
+
+<img src="https://images.unsplash.com/photo-1513278974582-3e1b4a4fa21d?auto=format&fit=crop&w=800&q=80" alt="Reception">
+</div>
+
+</section>
+
+<!-- Booking Section -->
+
+<section id="booking" class="booking">
+
+<h2>Book Your Event</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="tel" id="phone" placeholder="Mobile Number" required>
+
+<select id="event">
+<option>Wedding</option>
+<option>Reception</option>
+<option>Engagement</option>
+<option>Birthday Party</option>
+<option>Corporate Event</option>
+</select>
+
+<input type="number" id="guests" placeholder="Number of Guests">
+
+<!-- Event Date -->
+<input type="date" id="date" required>
+
+<!-- Food Type -->
+<select id="food">
+    <option value="">Select Food Type</option>
+    <option>Veg</option>
+    <option>Non-Veg</option>
+    <option>Veg + Non-Veg</option>
+</select>
+
+<!-- Package -->
+<select id="package">
+    <option value="">Select Package</option>
+    <option>Gold</option>
+    <option>Platinum</option>
+    <option>Diamond</option>
+</select>
+
+<button type="button" onclick="bookNow()">
+Book on WhatsApp
+</button>
+
+</form>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Successful Weddings</p>
+</div>
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>10000+</h2>
+<p>Happy Guests</p>
+</div>
+
+<div class="stat">
+<h2>24×7</h2>
+<p>Customer Support</p>
+</div>
+
+</section>
+
+<!-- Customer Reviews -->
+
+<section class="reviews">
+
+<h2>What Our Customers Say</h2>
+
+<div class="review-box">
+
+<div class="review-card">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+
+<h3>Rahul Sharma</h3>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<p>
+Amazing decoration and delicious food.
+Our wedding became unforgettable.
+</p>
+
+</div>
+
+<div class="review-card">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+
+<h3>Priya Singh</h3>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<p>
+Best Marriage Hall in the city.
+Luxury interior and great service.
+</p>
+
+</div>
+<div class="review-card">
+
+<img src="https://randomuser.me/api/portraits/men/68.jpg" alt="Customer">
+
+<h3>Amit Verma</h3>
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<p>
+Everything was perfect.
+Highly recommended for weddings.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-box">
+
+<h3>❓ Do you provide Catering?</h3>
+<p>Yes, Veg & Non-Veg Catering Available.</p>
+
+<h3>❓ Is Parking Available?</h3>
+<p>Yes, Large Parking Space Available.</p>
+
+<h3>❓ Is AC Hall Available?</h3>
+<p>Yes, Fully Air Conditioned Hall.</p>
+
+<h3>❓ Can I Book Online?</h3>
+<p>Yes, You can book directly on WhatsApp.</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 +91 9919342734</p>
+
+<p>📧 info@welcomemarriagehall.com</p>
+
+<p>📍 Welcome Marriage Hall, Your City, India</p>
+
+<a href="https://wa.me/919919342734" class="whatsapp-btn" target="_blank">
+Book on WhatsApp
+</a>
+
+</section>
+
+<!-- Google Map -->
+
+<section class="map">
+
+<h2>Our Location</h2>
+
+<p>📍 Welcome Marriage Hall</p>
+
+<a href="https://maps.app.goo.gl/b6bgWxV9PgERHJvM6?g_st=ac"
+   target="_blank"
+   class="btn">
+   📍 Open in Google Maps
+</a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>Welcome Marriage Hall</h2>
+
+<p>Luxury Marriage Hall For Weddings, Receptions & Events.</p>
+
+<p>© 2026 Welcome Marriage Hall. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<button id="topBtn">⬆</button>
+
+<button id="darkBtn">🌙</button>
+
+<div id="lightbox" onclick="closeImage()">
+    <img id="lightbox-img">
+</div>
+
+</body>
+</html>
